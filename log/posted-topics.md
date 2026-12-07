@@ -12,6 +12,12 @@
 
 ---
 
+## 2026-12-07
+- **Тема:** «As AI shopping assistants multiply, retailers race to take back the purchase funnel» (Digiday, Kimeko McCoy, 04.12.2026) — Target (Ask Target, користувачі купують ~2x частіше), Sephora, Instacart Clementine, Walmart Sparky, Home Depot, Lowe's; IAB: 78% рекламодавців кажуть, що AI-пошук порвав шлях до покупки; Forrester: 1 з 20 споживачів перейде на діалоги; реклама вже в Sparky/Alexa for Shopping, Instacart тестує sponsored products у Clementine. Користувач обрав варіант 1. Невибрані чернетки: Adweek — ChatGPT ads $3B run rate; Marketing Dive/IAB — AI-агенти й втрата сигналів (39% пошукові запити).
+- **Джерело:** https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/
+- **Картка:** cards/2026-12-07.png
+- **Статус:** заплановано в Publer на 2026-12-07 10:00 Київ (08:00 UTC), акаунт LinkedIn Mykhailo Bilyk, media_id 6b1652ed90966dc1c9152c60, job_id 6b1652f9e2e029e0b6dada45 (status "complete", failures порожній). РЕКОМЕНДОВАНА ручна перевірка в Publer UI. Auto-comment недоступний на тарифі — джерело додати вручну першим коментарем.
+
 ## 2026-11-26
 - **Тема:** Amazon купує рекламу в ChatGPT, але блокує його краулери
 - **Джерело:** https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/
