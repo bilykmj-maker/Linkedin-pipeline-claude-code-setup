@@ -10,6 +10,12 @@
 - **Статус:** заплановано в Publer на <дата/час, Київ>
 ```
 
+## 2026-12-21
+- **Тема:** Omnicom Media і Credera: споживачі та ШІ-агенти («Marketing in the Agentic Era»)
+- **Джерело:** https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/
+- **Картка:** cards/2026-12-21.png
+- **Статус:** заплановано в Publer на 2026-12-21 10:00 Київ (08:00 UTC), акаунт LinkedIn Mykhailo Bilyk (post_id 6b28ac1c156919fd4b32df3b, media_id 6b28ac126c9a9518dd9ecb98). Відповідь Publer не повернула scheduled_time — перевірити в Publer UI. Auto-comment вимкнено (план не підтримує) — джерело додати вручну першим коментарем.
+
 ---
 
 ## 2026-12-07
