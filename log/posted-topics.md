@@ -10,6 +10,12 @@
 - **Статус:** заплановано в Publer на <дата/час, Київ>
 ```
 
+## 2026-12-24
+- **Тема:** «The YouTube view count change is yet another reminder to ditch vanity metrics» (Digiday, 21.12.2026) — CPM за публічними переглядами впав ~40% (The Outloud Group), engaged views ~60% нижчі (Agentio). Користувач обрав варіант 3. Невибрані чернетки (Digiday — Programmatic Marketing Summit; Marketing Dive — P&G Brand OS) не закомічено.
+- **Джерело:** https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/
+- **Картка:** cards/2026-12-24.png
+- **Статус:** заплановано в Publer на 2026-12-24 10:00 Київ (08:00 UTC), акаунт LinkedIn Mykhailo Bilyk, media_id 6b2c93d2a489d9af0bde1344, job_id 6b2c93db27d0c667e86d2190 (status "complete", failures порожній). РЕКОМЕНДОВАНА ручна перевірка в Publer UI. Auto-comment недоступний на тарифі — джерело додати вручну першим коментарем.
+
 ## 2026-12-21
 - **Тема:** Omnicom Media і Credera: споживачі та ШІ-агенти («Marketing in the Agentic Era»)
 - **Джерело:** https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/
