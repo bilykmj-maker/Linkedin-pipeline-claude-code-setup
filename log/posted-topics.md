@@ -10,6 +10,12 @@
 - **Статус:** заплановано в Publer на <дата/час, Київ>
 ```
 
+## 2026-12-25
+- **Тема:** «ChatGPT Ads advertiser growth surges 300x, but U.S. adoption stalls» (Search Engine Land, дані Similarweb, ~22.12.2026) — 602 → ~187 000 рекламодавців; CTR у США 1,32% → 0,51%; 51% рекламодавців вересня повернулися в жовтні. Користувач обрав варіант 1. Невибрані чернетки (Digiday — Global Privacy Control у Safari; ExchangeWire — метрики 2027) не закомічено.
+- **Джерело:** https://searchengineland.com/chatgpt-ads-advertiser-growth-surges-300x-but-u-s-adoption-stalls-504849
+- **Картка:** cards/2026-12-25.png
+- **Статус:** заплановано в Publer на 2026-12-25 10:00 Київ (08:00 UTC), акаунт LinkedIn Mykhailo Bilyk, media_id 6b2df0b0e0788894023406a8, job_id 6b2df0b830411353f6ec77ed (status "complete", failures порожній; post_id і scheduled_time у відповіді не повернулись). РЕКОМЕНДОВАНА ручна перевірка в Publer UI. Auto-comment недоступний на тарифі — джерело додати вручну першим коментарем.
+
 ## 2026-12-24
 - **Тема:** «The YouTube view count change is yet another reminder to ditch vanity metrics» (Digiday, 21.12.2026) — CPM за публічними переглядами впав ~40% (The Outloud Group), engaged views ~60% нижчі (Agentio). Користувач обрав варіант 3. Невибрані чернетки (Digiday — Programmatic Marketing Summit; Marketing Dive — P&G Brand OS) не закомічено.
 - **Джерело:** https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/
