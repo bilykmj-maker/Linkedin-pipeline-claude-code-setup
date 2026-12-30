@@ -10,6 +10,13 @@
 - **Статус:** заплановано в Publer на <дата/час, Київ>
 ```
 
+## 2026-12-30
+- **Тема:** «How AI Agents Took Over Ad Buying and Shopping» (Adweek, 28.12.2026) — MMM у Hershey з Mutinex: очищення даних ~6 місяців → 24 години, план 12 моделей на рік замість 3 (цифри з партнерського матеріалу Adweek від 05.05.2026); Dentsu перебудував AI-платформу під власних агентів клієнтів. Користувач обрав варіант 1. Невибрані чернетки (AdExchanger — адтех M&A 2026; Digiday — незалежні агенції проти холдингів) не закомічено.
+- **Джерело:** https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/
+- **Додаткове джерело:** https://www.adweek.com/brand-marketing/using-agentic-ai-to-connect-across-the-funnel
+- **Картка:** cards/2026-12-30.png
+- **Статус:** заплановано в Publer на 2026-12-30 10:00 Київ (08:00 UTC), акаунт LinkedIn Mykhailo Bilyk, media_id 6b34b54b41bde8af13552397, job_id 6b34b553fd62a5058f190e46 (status "complete", failures порожній; post_id і scheduled_time у відповіді не повернулись). РЕКОМЕНДОВАНА ручна перевірка в Publer UI. Auto-comment недоступний на тарифі — джерело додати вручну першим коментарем.
+
 ## 2026-12-25
 - **Тема:** «ChatGPT Ads advertiser growth surges 300x, but U.S. adoption stalls» (Search Engine Land, дані Similarweb, ~22.12.2026) — 602 → ~187 000 рекламодавців; CTR у США 1,32% → 0,51%; 51% рекламодавців вересня повернулися в жовтні. Користувач обрав варіант 1. Невибрані чернетки (Digiday — Global Privacy Control у Safari; ExchangeWire — метрики 2027) не закомічено.
 - **Джерело:** https://searchengineland.com/chatgpt-ads-advertiser-growth-surges-300x-but-u-s-adoption-stalls-504849
