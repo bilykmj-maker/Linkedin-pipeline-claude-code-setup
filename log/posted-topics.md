@@ -10,6 +10,12 @@
 - **Статус:** заплановано в Publer на <дата/час, Київ>
 ```
 
+## 2027-01-01
+- **Тема:** «Retail Media Meets Merchandising» (Adweek, 30.12.2026) — Albertsons Media Collective і Razorfish: retail media разом із мерчандайзингом, 11 P&L → 1, інкрементальність замість ROAS. Користувач обрав варіант 1. Невибрані чернетки (Digiday — GEO-інструменти; Digiday — AppLovin) не закомічено.
+- **Джерело:** https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales
+- **Картка:** cards/2027-01-01.png
+- **Статус:** заплановано в Publer на 2027-01-04 10:00 Київ (08:00 UTC), акаунт LinkedIn Mykhailo Bilyk, media_id 6b373a61dac75ed205724a51, job_id 6b373a6c8c0df0f724050c1e (status "complete", failures порожній; post_id і scheduled_time у відповіді не повернулись). РЕКОМЕНДОВАНА ручна перевірка в Publer UI. Auto-comment недоступний на тарифі — джерело додати вручну першим коментарем.
+
 ## 2026-12-30
 - **Тема:** «How AI Agents Took Over Ad Buying and Shopping» (Adweek, 28.12.2026) — MMM у Hershey з Mutinex: очищення даних ~6 місяців → 24 години, план 12 моделей на рік замість 3 (цифри з партнерського матеріалу Adweek від 05.05.2026); Dentsu перебудував AI-платформу під власних агентів клієнтів. Користувач обрав варіант 1. Невибрані чернетки (AdExchanger — адтех M&A 2026; Digiday — незалежні агенції проти холдингів) не закомічено.
 - **Джерело:** https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/
